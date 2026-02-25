@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bingkun Ye | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <span class="brand-mark">BY</span>
+        <div class="brand-text">
+          <div class="brand-title">Bingkun Ye</div>
+          <div class="brand-subtitle">Computer Science Student</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <header class="page-header">
+      <h1>Contact</h1>
+      <p class="lead">This form validates input locally. It does not submit to a server.</p>
+    </header>
+
+    <section class="card">
+      <h2 class="h3">Message</h2>
+
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+          <p class="error" id="nameError" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <p class="error" id="emailError" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="error" id="messageError" aria-live="polite"></p>
+        </div>
+
+        <button class="btn" type="submit">Send</button>
+        <p class="success" id="formSuccess" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2 class="h3">Links</h2>
+      <ul class="list">
+        <li><strong>GitHub:</strong> bkzzz</li>
+        <li><strong>Email:</strong> ybk1579259499@gmail.com</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year"></span> Bingkun Ye</span>
+      <span class="muted">Contact</span>
+    </div>
+  </footer>
+</body>
+</html>
